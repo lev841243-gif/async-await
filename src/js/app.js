@@ -5,7 +5,7 @@ import GameSavingLoader from './GameSavingLoader';
     const saving = await GameSavingLoader.load();
     console.log(saving);
   } catch (error) {
-    // Сюда попадают ошибки чтения и разбора JSON.
+    // Здесь обрабатываем и сбой чтения, и ошибку разбора данных.
     console.error('Не удалось загрузить сохранение:', error);
   }
 })();
